@@ -1,0 +1,6 @@
+{
+  "name": "Edunexa",
+  "description": "Edunexa — International Education, E-Commerce Store & Global Work Permit Portal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
